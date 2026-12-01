@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0215-kth-largest-element-in-an-array) |
 | [0287-find-the-duplicate-number](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0287-find-the-duplicate-number) |
 | [0496-next-greater-element-i](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0496-next-greater-element-i) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0146-lru-cache) |
+| [0169-majority-element](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0387-first-unique-character-in-a-string) |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0387-first-unique-character-in-a-string) |
 ## Math
@@ -159,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0628-maximum-product-of-three-numbers) |
@@ -260,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0215-kth-largest-element-in-an-array) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 ## Backtracking
@@ -349,4 +354,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0994-rotting-oranges](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0994-rotting-oranges) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
