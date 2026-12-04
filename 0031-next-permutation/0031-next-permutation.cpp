@@ -1,28 +1,27 @@
 class Solution {
 public:
     void nextPermutation(vector<int>& nums) {
-        
-        int n = nums.size();
 
-        // 1. Find pivot
+        int n = nums.size();
         int i = n - 2;
 
-        while(i >= 0 && nums[i] >= nums[i + 1]){
+        // Step 1: Find pivot
+        while(i >= 0 && nums[i] >= nums[i+1]) {
             i--;
         }
 
-        // 2. Find just greater element
-        if(i >= 0){
+        // Step 2: Find successor and swap
+        if(i >= 0) {
             int j = n - 1;
 
-            while(nums[j] <= nums[i]){
+            while(nums[j] <= nums[i]) {
                 j--;
             }
 
             swap(nums[i], nums[j]);
         }
 
-        // 3. Reverse remaining part
+        // Step 3: Reverse right portion
         reverse(nums.begin() + i + 1, nums.end());
     }
 };
