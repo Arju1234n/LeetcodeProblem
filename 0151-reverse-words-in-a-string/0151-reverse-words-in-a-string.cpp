@@ -1,19 +1,33 @@
 class Solution {
 public:
     string reverseWords(string s) {
-        stringstream ss(s);
-        string word;
-        string ans="";
-        while(ss>>word){
-            if(ans==""){
-                ans=word;
-            }
-            else{
-            ans=word+ " "+ ans;
-            }
-        }
-return ans;
+        string ans = "";
+        int i = s.size() - 1;
 
-        
+        while(i >= 0) {
+
+            // Skip extra spaces
+            while(i >= 0 && s[i] == ' ') {
+                i--;
+            }
+
+            if(i < 0) break;
+
+            // Find the word
+            int j = i;
+
+            while(i >= 0 && s[i] != ' ') {
+                i--;
+            }
+
+            // Add word to answer
+            if(ans != "") {
+                ans += " ";
+            }
+
+            ans += s.substr(i + 1, j - i);
+        }
+
+        return ans;
     }
 };
