@@ -1,18 +1,19 @@
 class Solution {
 public:
     int peakIndexInMountainArray(vector<int>& arr) {
-        int left=0;
-        int right=arr.size()-1;
-        while(left<right){
-            int mid=left+(right-left)/2;
-            if(arr[mid]>arr[mid+1]){
-             right=mid;
-                
-            }
-            else{
-                left=mid+1;
-            }
+        int low=0;
+        int high=arr.size()-1;
+        while(low<high){
+            int mid=low+(high-low)/2;
+           if(arr[mid]<arr[mid+1]){
+            low=mid+1;
+           }
+             else{
+                high=mid;
+             
+            
         }
-        return right;
+        }
+        return low;
     }
 };
