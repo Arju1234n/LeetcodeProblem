@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0344-reverse-string) |
+| [0443-string-compression](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0876-middle-of-the-linked-list) |
 ## String
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0409-longest-palindrome](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0415-add-strings) |
+| [0443-string-compression](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0443-string-compression) |
 | [0459-repeated-substring-pattern](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0459-repeated-substring-pattern) |
 | [0567-permutation-in-string](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/Arju1234n/LeetcodeProblem/tree/master/0796-rotate-string) |
