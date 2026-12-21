@@ -2,25 +2,25 @@ class Solution {
 public:
     int singleNonDuplicate(vector<int>& nums) {
 
-        int left = 0;
-        int right = nums.size() - 1;
+        int low = 0;
+        int high = nums.size() - 1;
 
-        while (left < right) {
+        while(low < high) {
 
-            int mid = left + (right - left) / 2;
+            int mid = low + (high - low) / 2;
 
-            if (mid % 2 == 1) {
+            if(mid % 2 == 1) {
                 mid--;
             }
 
-            if (nums[mid] == nums[mid + 1]) {
-                left = mid + 2;
+            if(nums[mid] == nums[mid + 1]) {
+                low = mid + 2;
             }
             else {
-                right = mid;
+                high = mid;
             }
         }
 
-        return nums[left];
+        return nums[low];
     }
 };
