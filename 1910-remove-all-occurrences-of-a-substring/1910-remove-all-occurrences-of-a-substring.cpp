@@ -1,10 +1,20 @@
 class Solution {
 public:
     string removeOccurrences(string s, string part) {
-        while(s.find(part)!=string ::npos){
-            int pos=s.find(part);
-           s.erase(pos,part.length());
+
+        string ans = "";
+
+        for(int i = 0; i < s.size(); i++) {
+
+            ans.push_back(s[i]);
+
+            if(ans.size() >= part.size() &&
+               ans.substr(ans.size() - part.size()) == part) {
+
+                ans.erase(ans.size() - part.size());
+            }
         }
-        return s;
+
+        return ans;
     }
 };
