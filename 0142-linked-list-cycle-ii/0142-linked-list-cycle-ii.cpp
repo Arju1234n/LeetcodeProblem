@@ -1,4 +1,3 @@
-
 class Solution {
 public:
     ListNode *detectCycle(ListNode *head) {
@@ -6,18 +5,18 @@ public:
         ListNode* slow = head;
         ListNode* fast = head;
 
-        // Step 1: Detect cycle
-        while (fast != NULL && fast->next != NULL) {
+        // Phase 1: Detect cycle
+        while(fast != NULL && fast->next != NULL) {
 
             slow = slow->next;
             fast = fast->next->next;
 
-            if (slow == fast) {
+            if(slow == fast) {
 
-                // Step 2: Find cycle starting point
+                // Phase 2: Find cycle starting node
                 slow = head;
 
-                while (slow != fast) {
+                while(slow != fast) {
                     slow = slow->next;
                     fast = fast->next;
                 }
